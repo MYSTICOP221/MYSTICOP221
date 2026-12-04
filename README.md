@@ -8,12 +8,12 @@
 <a href="https://github.com/mysticop221">GitHub</a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=mysticop221&mode=light&v=2026-11-11" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=mysticop221&mode=dark&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-about?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="About Mystic: Likes Making Stuffs " />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=mysticop221&mode=light&v=2026-11-11" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=mysticop221&mode=dark&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pixel-hud?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
 </picture>
 
