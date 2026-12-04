@@ -12,11 +12,7 @@
 
 <br/>
 
-<img src="https://www.gitskins.com/api/section/studio-about?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="About Mystic: Frontend or full-stack engineer" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00FFE7&center=true&vCenter=true&width=600&height=60&lines=Loves+making+cool+stuffs.;Currently+making+Reviewlyx." alt="Loves making cool stuffs. Currently making Reviewlyx." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FFE7&center=true&vCenter=true&width=700&height=60&lines=Part+dinosaur%2C+part+code+goblin.;Slow+to+start%2C+hard+to+stop.;Currently+making+Reviewlyx." alt="Part dinosaur, part code goblin. Slow to start, hard to stop. Currently making Reviewlyx." />
 
 <br/><br/>
 
