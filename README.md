@@ -8,19 +8,22 @@
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-mysticop221-0d1117?style=for-the-badge&logo=github&logoColor=00FFE7&labelColor=0d1117)](https://github.com/mysticop221)
+<a href="https://github.com/mysticop221">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1500&color=00FFE7&center=true&vCenter=true&width=500&height=50&lines=%3E+github.com%2Fmysticop221" alt="> github.com/mysticop221" />
+</a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FFE7&center=true&vCenter=true&width=700&height=60&lines=Part+dinosaur%2C+part+code+goblin.;Slow+to+start%2C+hard+to+stop.;Currently+making+Reviewlyx." alt="Part dinosaur, part code goblin. Slow to start, hard to stop. Currently making Reviewlyx." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00FFE7&center=true&vCenter=true&width=700&height=60&lines=Part+dinosaur%2C+part+code+goblin.;Slow+to+start%2C+hard+to+stop.;Currently+making+cool+stuffs." alt="Part dinosaur, part code goblin. Slow to start, hard to stop. Currently making cool stuffs." />
 
 <br/><br/>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00FFE7&labelColor=0d1117)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=00FFE7&labelColor=0d1117)
-![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&labelColor=0d1117)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00FFE7&labelColor=0d1117)
-![Claude API](https://img.shields.io/badge/Claude_API-0d1117?style=for-the-badge&logo=anthropic&logoColor=00FFE7&labelColor=0d1117)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00FFE7&labelColor=0d1117)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00FFE7&labelColor=0d1117)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00FFE7&labelColor=0d1117)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00FFE7&labelColor=0d1117)
+![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=00FFE7&labelColor=0d1117)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00FFE7&labelColor=0d1117)
 
 </div>
 
