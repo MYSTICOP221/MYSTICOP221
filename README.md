@@ -1,31 +1,25 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mysticop221"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=mysticop221&mode=light&v=2026-11-11" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=mysticop221">
   <img src="https://www.gitskins.com/api/section/pixel-room?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="Mystic's pixel studio" />
-</picture></a>
+</a>
+
+<div align="center">
 
 <sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
-<a href="https://github.com/mysticop221">GitHub</a>
+<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=mysticop221&mode=dark&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/studio-about?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="About Mystic: Likes Making Stuffs " />
-</picture>
+[![GitHub](https://img.shields.io/badge/GitHub-mysticop221-0d1117?style=for-the-badge&logo=github&logoColor=00ffe7&labelColor=0d1117&color=00ffe7)](https://github.com/mysticop221)
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=mysticop221&mode=dark&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-hud?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00FFE7&center=true&vCenter=true&width=600&height=60&lines=Loves+making+stuff.;Currently+making+____________." alt="Typing animation: loves making stuff, currently making" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=mysticop221&title=%3E+Projects&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=mysticop221&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
-</picture>
+</div>
 
-<a href="https://github.com/MYSTICOP221/Y-Knot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=0&r=Y-Knot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=0&r=Y-Knot&mode=dark&v=2026-11-11" width="49%" alt="Y-Knot: Credit card fraud detection with XGBoost and Streamlit. Trained on 284,807 transactions, achieving 0.97 ROC-AUC and 0.83 recall on a held-out test set." /></picture></a> <a href="https://github.com/MYSTICOP221/SentryAlert"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=1&r=SentryAlert&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=1&r=SentryAlert&mode=dark&v=2026-11-11" width="49%" alt="SentryAlert: Vulnerability intelligence dashboard and passive dependency scanner. Explores NVD CVEs and CISA KEV, checks package versions against OSV advisories, and posts daily CISA alerts as GitHub Issues. Built with Python and Streamlit." /></picture></a>
-<a href="https://github.com/MYSTICOP221/FinAI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=2&r=FinAI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=2&r=FinAI&mode=dark&v=2026-11-11" width="49%" alt="FinAI: Software Engineering Project" /></picture></a> <a href="https://github.com/MYSTICOP221/AeroAudit"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=3&r=AeroAudit&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=3&r=AeroAudit&mode=dark&v=2026-11-11" width="49%" alt="AeroAudit: Aircraft maintenance logbook checker. Extracts key fields with quote-verified grounding, runs CARs-style rule checks, and seals results in tamper-evident ML-DSA-65 signed certificates. Built with Python and Streamlit, with an optional local Ollama model." /></picture></a>
+<img src="https://www.gitskins.com/api/section/pixel-hud?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=mysticop221&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/studio-log?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<img src="https://www.gitskins.com/api/section/pixel-header?username=mysticop221&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+
+<a href="https://github.com/MYSTICOP221/Y-Knot"><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=0&r=Y-Knot&mode=dark&v=2026-11-11" width="49%" alt="Y-Knot: Credit card fraud detection with XGBoost and Streamlit. Trained on 284,807 transactions, achieving 0.97 ROC-AUC and 0.83 recall on a held-out test set." /></a> <a href="https://github.com/MYSTICOP221/SentryAlert"><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=1&r=SentryAlert&mode=dark&v=2026-11-11" width="49%" alt="SentryAlert: Vulnerability intelligence dashboard and passive dependency scanner. Explores NVD CVEs and CISA KEV, checks package versions against OSV advisories, and posts daily CISA alerts as GitHub Issues. Built with Python and Streamlit." /></a>
+
+<a href="https://github.com/MYSTICOP221/FinAI"><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=2&r=FinAI&mode=dark&v=2026-11-11" width="49%" alt="FinAI: Software Engineering Project" /></a> <a href="https://github.com/MYSTICOP221/AeroAudit"><img src="https://www.gitskins.com/api/section/pixel-card?username=mysticop221&i=3&r=AeroAudit&mode=dark&v=2026-11-11" width="49%" alt="AeroAudit: Aircraft maintenance logbook checker. Extracts key fields with quote-verified grounding, runs CARs-style rule checks, and seals results in tamper-evident ML-DSA-65 signed certificates. Built with Python and Streamlit, with an optional local Ollama model." /></a>
+
+<img src="https://www.gitskins.com/api/section/studio-log?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
