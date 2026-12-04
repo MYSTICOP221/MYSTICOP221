@@ -31,8 +31,8 @@
 <br/>
 
 ![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=00FFE7&labelColor=0d1117)
-![ChatGPT](https://img.shields.io/badge/ChatGPT_(rival)-0d1117?style=for-the-badge&logo=openai&logoColor=00FFE7&labelColor=0d1117)
-![Gemini](https://img.shields.io/badge/Gemini_(rival)-0d1117?style=for-the-badge&logo=googlegemini&logoColor=00FFE7&labelColor=0d1117)
+![ChatGPT](https://img.shields.io/badge/ChatGPT_-0d1117?style=for-the-badge&logo=openai&logoColor=00FFE7&labelColor=0d1117)
+![Gemini](https://img.shields.io/badge/Gemini_-0d1117?style=for-the-badge&logo=googlegemini&logoColor=00FFE7&labelColor=0d1117)
 
 
 
