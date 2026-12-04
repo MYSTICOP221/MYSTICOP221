@@ -30,4 +30,4 @@
   <img src="https://www.gitskins.com/api/section/studio-log?username=mysticop221&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mysticop221">GitSkins</a></sub>
+
