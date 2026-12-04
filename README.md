@@ -20,10 +20,21 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00FFE7&labelColor=0d1117)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00FFE7&labelColor=0d1117)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00FFE7&labelColor=0d1117)
+![Go](https://img.shields.io/badge/Go-0d1117?style=for-the-badge&logo=go&logoColor=00FFE7&labelColor=0d1117)
+![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00FFE7&labelColor=0d1117)
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00FFE7&labelColor=0d1117)
 ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00FFE7&labelColor=0d1117)
 ![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=00FFE7&labelColor=0d1117)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00FFE7&labelColor=0d1117)
+
+<br/>
+
+![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=00FFE7&labelColor=0d1117)
+![ChatGPT](https://img.shields.io/badge/ChatGPT_(rival)-0d1117?style=for-the-badge&logo=openai&logoColor=00FFE7&labelColor=0d1117)
+![Gemini](https://img.shields.io/badge/Gemini_(rival)-0d1117?style=for-the-badge&logo=googlegemini&logoColor=00FFE7&labelColor=0d1117)
+
+
 
 </div>
 
